@@ -3,7 +3,7 @@
 Infrastructure de référence du système de plugins : registre OCI (zot / Harbor), Flux, OpenFGA (modèle et tests), NATS, Envoy, OpenBao (clés de signature, ADR-17), Kyverno, observabilité (Prometheus, OpenTelemetry, Perses, ADR-19) et profils `small` / `standard`.
 
 - **Langage** : Infrastructure as code (YAML, Helm, Flux)
-- **Visibilité** : privé
+- **Visibilité** : public
 
 ## Règles de travail
 
